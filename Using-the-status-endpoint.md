@@ -15,6 +15,19 @@ A published data object contains the following properties:
 * archiveLocation: (String), url of the location where the zipfile containing this data can be found
 * updateMessage: (String), info message about the changes in the most recent update
 
+Example
+
+```
+{
+	"game": "PF2",
+	"name": "feat",
+	"revision": 18,
+	"publishedDate": "2020-09-06 17:15:46",
+	"archiveLocation": "http://dndata.mindsoup.net/dndata/pf2/feat.18.zip",
+	"updateMessage": "Pathfinder Adventure Path #151: The Show Must Go On: republish spells and feats"
+}
+```
+
 Each object in the books array is a book that is currently published. Inside its archive is a JSON file by the same name as the archive. That file contains all currently published game objects (spells, feats, etc) from that book.
 
 Each object in the collections array is a collection of all objects of a specific type (across all books), as well as one "all" collection containing all objects from all books. The name of collection indicates what type of objects it contains ("spell", "feat", etc). Each archive contains a JSON file by the same name as the published-data object ("spell.json", "all.json", etc), containing all objects of this type.
