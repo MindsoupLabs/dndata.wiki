@@ -1,5 +1,7 @@
 The status endpoint is located https://dndata-production.herokuapp.com/status/[GAME], and takes one path parameter as input, which is the game. For Pathfinder 2nd Edition, the endpoint is https://dndata-production.herokuapp.com/status/PF2.
 
+Since the webapp runs on a free heroku instance, it might be inactive after a period without requests. If so, it will take about 20-30 seconds to spin up. Keep this possible time in mind when querying this endpoint.
+
 ## Endpoint ##
 
 The endpoint returns an object with two properties: books and collections. Each of these properties is an array published-data objects. 
@@ -22,4 +24,12 @@ Each archive also contains a legal.txt file for copyright acknowledgments etc.
 ## JSON file contents ##
 
 Each JSON file contains an object that is a map where the keys are the type of objects ("SPELL", "FEAT", etc) and the value is an array of all objects of that type within the collection. This is guaranteed to be valid JSON.
+
+These files always contain all relevant data, not just the changes. There are no delta files available.
+
+## Auto updaters ##
+
+You can build an auto updater to automatically check for and import updated data. For example, if your product is a spellbook app, your updater can periodically check if the version of the "spell" published-data object in the collections array has increased from the last time it ran. If so, it can download the archive, extract the JSON file, read its contents and import the data into your own system.
+
+We ask that you do not check more frequently than once a day.
 
