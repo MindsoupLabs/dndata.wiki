@@ -30,7 +30,7 @@ Example
 
 Each object in the books array is a book that is currently published. Inside its archive is a JSON file by the same name as the archive. That file contains all currently published game objects (spells, feats, etc) from that book.
 
-Each object in the collections array is a collection of all objects of a specific type (across all books), as well as one "all" collection containing all objects from all books. The name of collection indicates what type of objects it contains ("spell", "feat", etc). Each archive contains a JSON file by the same name as the published-data object ("spell.json", "all.json", etc), containing all objects of this type.
+Each object in the collections array is a collection of all objects of a specific type (across all books), as well as one "all" collection containing all objects from all books. The name of collection indicates what type of objects it contains ("spell", "feat", etc). Each archive contains a JSON file by the same name as the published-data object ("spell.json", "all.json", etc), containing all objects of this type. These archives are automatically updated if book content is published that matches the archive's type.
 
 Each archive also contains a legal.txt file for copyright acknowledgments etc.
 
