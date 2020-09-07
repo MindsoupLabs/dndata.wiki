@@ -6,7 +6,7 @@ You can click the blue Review button to start the review process. Keep in mind y
 
 ![](https://i.imgur.com/bqRpbXZ.png)
 
-Here you can see a statblock preview based on the information entered by a content editor. Next to the preview statblock is an iframe where we display the official statblock from archives of nethys.
+Here you can see a statblock preview based on the information entered by a content editor. Next to the preview statblock is an iframe where we display the official documentation from archives of nethys. This will initially be a page with search results, but there should be a link to the exact object you're editing front and center at 'Contains Exact Matches'. Clicking the link there will take you to the stat block. Keep in mind that in some cases there are multiple objects (a spell and a feat for example) with the same name. Make sure you open the right page.
 
 You should carefully verify that all the data from the original stat block is present in the preview. Keep in mind that the statblock preview is visually quite rough. It is suggested that you are familiar with [[Data entry]] which explains in more detail how entered data is displayed in the preview stat block.
 
