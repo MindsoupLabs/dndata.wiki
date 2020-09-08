@@ -10,6 +10,6 @@ The following images link to videos that give more information on the editing pr
 
 [![introduction](https://img.youtube.com/vi/2PfuZb0UIjo/0.jpg)](https://www.youtube.com/watch?v=2PfuZb0UIjo)
 
-## adding a feat##
+## adding a feat ##
 
 [![adding a feat](https://img.youtube.com/vi/QlM0jEKbgcY/0.jpg)](https://www.youtube.com/watch?v=QlM0jEKbgcY)
