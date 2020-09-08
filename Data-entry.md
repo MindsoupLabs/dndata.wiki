@@ -1,6 +1,6 @@
 After logging in, you can click on the Edit option in the menu to select an item for editing. Opening an object for editing assigns it to you (and unassigns whatever object you had previously assigned). This ensures objects do not get edited by multiple editors at the same time.
 
-The following videos give more information on the editing process.
+The following images link to videos that give more information on the editing process.
 
 ## introduction ##
 
