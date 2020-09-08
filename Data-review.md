@@ -1,3 +1,9 @@
+## how to video ##
+
+[![adding a spell](https://img.youtube.com/vi/-vQ8BWy69VU/0.jpg)](https://www.youtube.com/watch?v=-vQ8BWy69VU)
+
+## explanation ##
+
 If you have review privileges, you should have a review option in your sidebar allowing you to go to the review overview page. On this page, you can see all objects that are awaiting review. Reviewing is an important part of our data management process, providing a safeguard against publishing incorrect information.
 
 ![](https://i.imgur.com/2QO5PIk.png)
